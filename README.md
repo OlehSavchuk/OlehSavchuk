@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @OlehSavchuk
-- 👀 I’m interested in Theoretical Physics and Machine Learning
-- 🌱 I’m currently learning Unity, Cuda, Algorithms
-- 💞️ I’m looking to collaborate on Machine Learning in Physics, fluctuations and correlations
+- 👀 I’m interested in Finance, Theoretical Physics and Machine Learning
+- 🌱 I’m currently learning Quant Research and Development
+- 💞️ I’m looking to collaborate on Statistical analysis and risk management in asset allocation
 - 📫 How to reach me savchukolegv@gmail.com
 
 <!---
