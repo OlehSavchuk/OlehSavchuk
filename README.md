@@ -2,7 +2,7 @@
 
 Building exact-likelihood generative models, differentiable numerical solvers, and high-throughput GPU/C++ systems for noisy, high-variance data.
 
-🌐 **[olehsavchuk.github.io](https://olehsavchuk.github.io)** · 📄 **[1-Page Quant/ML Resume](https://olehsavchuk.github.io/uploads/Oleh_Savchuk_Resume.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/oleh-savchuk-5640291b9/)** · 🎓 **[Google Scholar](https://scholar.google.com/citations?user=pEXcS4EAAAAJ)** · ✉️ **savchukolegv@gmail.com**
+🌐 **[olehsavchuk.github.io](https://olehsavchuk.github.io)** · 📄 **[1-Page Quant/ML Resume](https://olehsavchuk.github.io/uploads/Oleh_Savchuk_Resume.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/oleh-savchuk-phd/)** · 🎓 **[Google Scholar](https://scholar.google.com/citations?user=pEXcS4EAAAAJ)** · ✉️ **savchukolegv@gmail.com**
 
 ---
 
